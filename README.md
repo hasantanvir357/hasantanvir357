@@ -4,7 +4,7 @@
   <br/><br/>
 
   <h1>Hi there, I'm Tanvir Hasan 👋</h1>
-  <h3>MERN Stack Developer | React & Next.js Specialist</h3>
+  <h3>Full Stack Developer (MERN)| React & Next.js Specialist</h3>
   <p>Crafting scalable full-stack applications, seamless APIs, and responsive digital experiences.</p>
 
   <p>
